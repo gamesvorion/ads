@@ -572,9 +572,11 @@
       font-size: 1.5rem;
       color: #fff;
       letter-spacing: 0.05em;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .nav-logo span { color: var(--green); }
-    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    .nav-links { display: flex; gap: 1.2rem; list-style: none; flex-wrap: nowrap; }
     .nav-links a {
       font-family: 'Barlow Condensed', sans-serif;
       font-size: 0.85rem;
@@ -583,10 +585,13 @@
       color: var(--muted);
       text-decoration: none;
       transition: color 0.15s;
+      white-space: nowrap;
     }
     .nav-links a:hover { color: var(--green); }
+    .nav-links a.privacy { color: rgba(255,255,255,0.3); font-size: 0.78rem; }
+    .nav-links a.privacy:hover { color: var(--green); }
 
-    @media (max-width: 500px) { .nav-links { display: none; } }
+    @media (max-width: 600px) { .nav-links { display: none; } }
   </style>
 </head>
 <body>
@@ -599,6 +604,7 @@
     <li><a href="#balls">Balls</a></li>
     <li><a href="#modes">Modes</a></li>
     <li><a href="#download">Download</a></li>
+    <li><a href="https://sites.google.com/view/cricketsmash-privacypolicy/home" target="_blank" class="privacy">Privacy Policy</a></li>
   </ul>
 </nav>
 
@@ -867,31 +873,9 @@
   <div class="container">
     <p class="section-label reveal">What's Next</p>
     <h2 class="section-title reveal">Coming Soon</h2>
-    <p class="section-desc reveal">Big updates are on the way. Here's a sneak peek at what's coming to Cricket Smash.</p>
-    <div class="how-grid" style="margin-top:2.5rem;">
-      <div class="how-card reveal" style="border-color:rgba(245,200,66,0.2);">
-        <div style="font-size:2rem;margin-bottom:0.5rem;">🌐</div>
-        <div class="how-title">Online Leaderboard</div>
-        <div class="how-desc">Compete globally — your high scores ranked against players worldwide in real time.</div>
-      </div>
-      <div class="how-card reveal reveal-delay-1" style="border-color:rgba(245,200,66,0.2);">
-        <div style="font-size:2rem;margin-bottom:0.5rem;">🎽</div>
-        <div class="how-title">Player Customisation</div>
-        <div class="how-desc">Unlock and equip different bats, kits, and stadium themes as you progress through levels.</div>
-      </div>
-      <div class="how-card reveal reveal-delay-2" style="border-color:rgba(245,200,66,0.2);">
-        <div style="font-size:2rem;margin-bottom:0.5rem;">⚡</div>
-        <div class="how-title">New Ball Types</div>
-        <div class="how-desc">More balls with unique effects are being developed. New challenges, new strategies.</div>
-      </div>
-      <div class="how-card reveal reveal-delay-3" style="border-color:rgba(245,200,66,0.2);">
-        <div style="font-size:2rem;margin-bottom:0.5rem;">🏆</div>
-        <div class="how-title">Daily Challenges</div>
-        <div class="how-desc">New challenge modes every day with special rules, score targets, and exclusive rewards.</div>
-      </div>
-    </div>
+    <p class="section-desc reveal">Big updates are on the way. Stay tuned for new features coming to Cricket Smash!</p>
     <p class="reveal" style="margin-top:2rem;font-family:'Barlow Condensed',sans-serif;font-size:0.85rem;letter-spacing:0.15em;color:var(--muted);text-transform:uppercase;">
-      Have a suggestion? <a href="https://play.google.com/store/apps/details?id=com.vorion.cricketsmash" style="color:var(--green);text-decoration:none;">Leave a review on Google Play ↗</a>
+      Have a suggestion? <a href="https://play.google.com/store/apps/details?id=com.vorion.cricketsmash" style="color:var(--green);text-decoration:none;" target="_blank">Leave a review on Google Play ↗</a>
     </p>
   </div>
 </section>
